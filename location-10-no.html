@@ -48,7 +48,7 @@
           "name": "What types of workspaces are available at this location?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This center offers Dedicated Desks, Private Cabins, Private Offices, Meeting Rooms, and Virtual Office options, subject to availability."
+            "text": "This center offers Dedicated Desks, Private Cabins, Private Offices, Meeting Rooms, Day Passes, and Virtual Office options, subject to availability."
           }
         },
         {
@@ -400,6 +400,22 @@
                                     <p class="font-sans font-bold text-xl text-ink">₹30,000<span class="text-sm font-normal text-gray-500">/cabin*</span></p>
                                 </div>
                             </div>
+
+                            <div class="border border-ink bg-white p-6 mb-4 flex flex-col md:flex-row md:items-center gap-6 hover:shadow-md transition-shadow">
+                                <div class="flex items-start gap-5 flex-grow">
+                                    <div class="w-12 h-12 bg-sage rounded-full flex items-center justify-center flex-shrink-0 text-ink">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-serif text-2xl text-ink mb-2">Private Offices</h4>
+                                        <p class="text-sm text-gray-600 font-sans leading-relaxed">Customised workplace solutions built around your team. Connect with us to plan yours.</p>
+                                    </div>
+                                </div>
+                                <div class="md:text-right flex-shrink-0 md:min-w-[140px] pt-4 md:pt-0 border-t md:border-t-0 border-gray-100">
+                                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Starting at</p>
+                                    <p class="font-sans font-bold text-xl text-ink">₹90,000<span class="text-sm font-normal text-gray-500">/office*</span></p>
+                                </div>
+                            </div>
                             <p class="text-xs text-gray-500 font-sans mt-2">* Taxes applicable</p>
                         </div>
 
@@ -413,12 +429,12 @@
                                     </div>
                                     <div>
                                         <h4 class="font-serif text-2xl text-ink mb-2">Day Passes</h4>
-                                        <p class="text-sm text-gray-600 font-sans leading-relaxed">Drop in for the day. Gives you full access to our open lounge, superfast Wi-Fi, and pantry amenities from 9 AM to 7 PM.</p>
+                                        <p class="text-sm text-gray-600 font-sans leading-relaxed">Drop in for the day. Gives you full access to our open lounge, superfast Wi-Fi, and pantry amenities from 10 AM to 8 PM.</p>
                                     </div>
                                 </div>
                                 <div class="md:text-right flex-shrink-0 md:min-w-[140px] pt-4 md:pt-0 border-t md:border-t-0 border-gray-100">
                                     <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Starting at</p>
-                                    <p class="font-sans font-bold text-xl text-ink">₹500<span class="text-sm font-normal text-gray-500">/day</span></p>
+                                    <p class="font-sans font-bold text-xl text-ink">₹500<span class="text-sm font-normal text-gray-500">/day*</span></p>
                                 </div>
                             </div>
 
@@ -429,12 +445,12 @@
                                     </div>
                                     <div>
                                         <h4 class="font-serif text-2xl text-ink mb-2">Meeting Rooms</h4>
-                                        <p class="text-sm text-gray-600 font-sans leading-relaxed">Fully equipped, soundproof meeting rooms featuring smart TVs and whiteboards. Available to book by the hour.</p>
+                                        <p class="text-sm text-gray-600 font-sans leading-relaxed">Fully equipped, soundproof meeting rooms with an interactive, writable TV panel. Available to book by the hour.</p>
                                     </div>
                                 </div>
                                 <div class="md:text-right flex-shrink-0 md:min-w-[140px] pt-4 md:pt-0 border-t md:border-t-0 border-gray-100">
                                     <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Starting at</p>
-                                    <p class="font-sans font-bold text-xl text-ink">₹700<span class="text-sm font-normal text-gray-500">/hr</span></p>
+                                    <p class="font-sans font-bold text-xl text-ink">₹700<span class="text-sm font-normal text-gray-500">/hr*</span></p>
                                 </div>
                             </div>
                         </div>
@@ -453,9 +469,10 @@
                                 </div>
                                 <div class="md:text-right flex-shrink-0 md:min-w-[140px] pt-4 md:pt-0 border-t md:border-t-0 border-gray-100">
                                     <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Starting at</p>
-                                    <p class="font-sans font-bold text-xl text-ink">₹1,500<span class="text-sm font-normal text-gray-500">/mo</span></p>
+                                    <p class="font-sans font-bold text-xl text-ink">₹1,500<span class="text-sm font-normal text-gray-500">/mo*</span></p>
                                 </div>
                             </div>
+                            <p class="text-xs text-gray-500 font-sans mt-2">* Taxes applicable</p>
                     </div>
 
                     <div class="col-span-1 lg:col-span-4 relative">
@@ -490,6 +507,7 @@ class="space-y-4 font-sans">
                                         <option value="" disabled selected>Membership Plan*</option>
                                         <option value="dedicated-desks" class="text-ink">Dedicated Desks</option>
                                         <option value="private-cabins" class="text-ink">Private Cabins</option>
+                                    <option value="private-offices" class="text-ink">Private Offices</option>
                                         <option value="day-pass" class="text-ink">Day Pass</option>
                                         <option value="meeting-rooms" class="text-ink">Meeting Rooms</option>
                                         <option value="virtual-office" class="text-ink">Virtual Office</option>
@@ -635,7 +653,7 @@ class="space-y-4 font-sans">
                         </button>
                         <div class="faq-answer">
                             <p class="pb-6 md:pb-8 text-gray-600 text-sm md:text-lg leading-relaxed font-sans max-w-2xl">
-                           This center offers Dedicated Desks, Private Cabins, Private Offices, Meeting Rooms, and Virtual Office options, subject to availability.
+                           This center offers Dedicated Desks, Private Cabins, Private Offices, Meeting Rooms, Day Passes, and Virtual Office options, subject to availability.
                             </p>
                         </div>
                     </div>
